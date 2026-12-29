@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mod_thunder_blade",
+  "version": "1.0.0",
+  "name": "Thunder Blade",
+  "description": "Adds the powerful Thunder Blade that strikes lightning and grants speed boosts.",
+  "authors": ["Fabric Developer"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.fabricmc.thunderblade.ThunderBladeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
